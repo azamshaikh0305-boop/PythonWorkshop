@@ -1,0 +1,7 @@
+age=25
+user= input("Enter your age: ")
+while(age<=60):
+    print(f"{age}")
+    age=age+1
+
+
